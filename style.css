@@ -1,6 +1,6 @@
 body {
   font-family: Arial, sans-serif;
-  background: linear-gradient(135deg, #141e30, #243b55);
+  background: url(image.jpeg)no-repeat center center fixed;
   background-size: cover;
   background-color: #111; /* fallback */
 
